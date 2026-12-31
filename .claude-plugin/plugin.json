@@ -1,0 +1,6 @@
+{
+  "name": "mailer",
+  "version": "0.1.0",
+  "description": "讓 Claude Code 寄信向使用者回報工作結果",
+  "author": { "name": "kent010341" }
+}

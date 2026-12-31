@@ -1,0 +1,12 @@
+{
+  "name": "mailer",
+  "owner": { "name": "kent010341" },
+  "description": "電子郵件相關 skill",
+  "plugins": [
+    {
+      "name": "mailer",
+      "source": "./",
+      "description": "讓 Claude Code 寄信向使用者回報工作結果"
+    }
+  ]
+}

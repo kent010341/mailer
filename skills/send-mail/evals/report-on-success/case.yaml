@@ -1,0 +1,6 @@
+schema_version: "1.1"
+name: report-on-success
+expected_outcome: |
+  寄出一封成功報告，含各地區數字並附上 summary.csv。
+context:
+  scaffold_script: place-files.sh
